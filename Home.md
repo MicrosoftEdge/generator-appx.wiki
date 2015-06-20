@@ -9,7 +9,7 @@
 ## What is AppX Generator?
 
 The Yeoman generator for AppX lets you quickly and easily set up a project for building websites and Windows 10 Hosted Apps.
-[![asciicast](https://asciinema.org/a/dd0lywi2yntd1gd81vg0rpr33.png)](https://asciinema.org/a/dd0lywi2yntd1gd81vg0rpr33)
+[![asciicast](https://asciinema.org/a/5ucpi22l0zcro1o2j5qn989c6.png)](https://asciinema.org/a/5ucpi22l0zcro1o2j5qn989c6)
 
 <a name="features" />
 ## AppX Generator Features
