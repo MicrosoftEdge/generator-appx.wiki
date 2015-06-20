@@ -131,3 +131,6 @@ Open the folder in your favorite text editor or IDE, and make a change in one of
 ## Next Steps
 
 If you are fairly comfortable with scaffolding out a new project and are interested in what else this project can offer, please check out the [Usage](https://alxlu.github.com/generator-appx/wiki/Usage) section in the sidebar.
+
+For a quick refresher, you can visit the [Quick Start](https://alxlu.github.com/generator-appx/wiki/Quick-Start) section in the sidebar or check out the asciicinema recording below:
+[![asciicast](https://asciinema.org/a/5ucpi22l0zcro1o2j5qn989c6.png)](https://asciinema.org/a/5ucpi22l0zcro1o2j5qn989c6)
