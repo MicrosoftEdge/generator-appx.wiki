@@ -30,13 +30,23 @@ This task copies your images from the `src/img` to the `dist/img` directory. Ima
 This task copies your JavaScript files from the `src/js` folder to the `dist/js` folder.
 
 ### Markup
-This task copies your html documents from the `src/html` to the `dist` folder.
+This task copies your html documents from the `src/html` to the root of the `dist` folder.
+
+If you want to use [Swig](http://paularmstrong.github.io/swig/) templates, this task will compile those as well.
 
 **Note:** unlike the Images, JS, and SASS tasks, this task copies the files to the root of the `dist` directory. This should be taken into account when linking your CSS and JavaScript files.
 
 ### Misc
+This task copies any miscellaneous files from `src/misc` to the root of the `dist` folder.
 
-### Watch/Browser-Sync
+**Note:** unlike the Images, JS, and SASS tasks, this task copies the files to the root of the `dist` directory. This should be taken into account when linking your CSS and JavaScript files.
 
 ### Browserify
+This task lets you use NodeJS style CommonJS modules on the front-end. It is used on several prominent web properties from companies like Facebook and Netflix. To learn more about using Browserify with this project, please check out the [Examples](https://github.com/alxlu/generator-appx/wiki/Examples#Browserify) section.
 
+Browserify also lets you add transforms to transpile your code. This is useful if you want to use ES6/JavaScript 2015 or JSX.
+
+You can learn more about Browswerify [here](http://browserify.org/). 
+
+### Watch/Browser-Sync
+This task watches all of your source files for changes. Once you save a file, it will either refresh the page (JavaScript/HTML change) or inject the changes (CSS) accordingly across all browsers.
