@@ -50,3 +50,5 @@ You can learn more about Browswerify [here](http://browserify.org/).
 
 ### Watch/Browser-Sync
 This task watches all of your source files for changes. Once you save a file, it will either refresh the page (JavaScript/HTML change) or inject the changes (CSS) accordingly across all browsers.
+
+Browser-Sync also includes additional features such as synchronized browser testing between multiple devices and browsers. Learn more [here](http://www.browsersync.io/)
