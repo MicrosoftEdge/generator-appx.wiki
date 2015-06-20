@@ -1,9 +1,28 @@
 [[images/yoappx-480.gif]]
-Welcome to the generator-appx wiki!
 
+### Contents
 1. <a href="#what">What is AppX Generator?</a>
+1. <a href="#features">AppX Generator Features</a>
+1. <a href="#how">Get Started</a>
 
 <a name="what" />
-# What is AppX Generator?
+## What is AppX Generator?
 
-The Yeoman generator for AppX lets you quickly set up a project for developing websites and Windows 10 Hosted Apps.
+The Yeoman generator for AppX lets you quickly and easily set up a project for building websites and Windows 10 Hosted Apps.
+[![asciicast](https://asciinema.org/a/dd0lywi2yntd1gd81vg0rpr33.png)](https://asciinema.org/a/dd0lywi2yntd1gd81vg0rpr33)
+
+<a name="features" />
+## AppX Generator Features
+
+The scaffolded out project includes the following tools, tasks, and workflows:
+
+- [Browserify](http://browserify.org/) (with [browserify-shim](https://github.com/thlorenz/browserify-shim))
+- Windows 10 Hosted App Build System
+- [Watchify](https://github.com/substack/watchify) (caching version of browserify for super fast rebuilds)
+- [SASS](http://sass-lang.com/) (super fast libsass with [source maps](https://github.com/sindresorhus/gulp-ruby-sass#sourcemap), and [autoprefixer](https://github.com/sindresorhus/gulp-autoprefixer))
+- [BrowserSync](http://browsersync.io) for live reloading and a static server
+- [Image optimization](https://www.npmjs.com/package/gulp-imagemin)
+- Error handling in the console [and in Notification Center](https://github.com/mikaelbr/gulp-notify)
+- Shimming non common-js vendor code with other dependencies (like a jQuery plugin)
+- Multiple bundles with shared dependencies
+- Separate compression task for production builds
