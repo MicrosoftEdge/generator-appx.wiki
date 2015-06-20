@@ -1,0 +1,1 @@
+* [Home](https://github.com/alxlu/generator-appx/wiki)
