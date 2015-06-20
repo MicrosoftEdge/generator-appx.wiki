@@ -50,8 +50,27 @@ You will then receive a few prompts. If this is your first time scaffolding out 
 
 Yeoman will then scaffold out the app for you and proceed to install the npm dependencies. This step will take some time on slower machines because of the npm dependency installation. To easily speed this up significantly check out the [Tips](https://github.com/alxlu/generator-appx/wiki) section in the sidebar.
 
+### Folder Structure
 
-### Run gulp
+The project will scaffold out the following folder structure.
+```
+├── README.md
+├── gulpfile.js/
+│   ├── ...
+├── node_modules/
+│   ├── ...
+├── package.json
+└── src/
+    ├── AppxManifest.xml
+    ├── bundles/
+    ├── css/
+    ├── html/
+    ├── img/
+    ├── js/
+    └── misc/
+```
+
+### Run Gulp
 
 Next, simply type:
 ```shell
@@ -59,4 +78,5 @@ gulp
 ```
 This should begin all the default gulp tasks, create a local server, and spawn your default browser pointing to the local server.
 
-**Note:** If your default browser is Microsoft Edge, this will not work. This is because of a built in security restriction that prevents Microsoft Edge from debugging localhost. You can load up another browser and point it to ```http://localhost:3000```. Or, to get around the localhost restriction, you can follow the instructions [here](http://dev.modern.ie/platform/faq/how-can-i-debug-localhost).
+**Note:** If your default browser is Microsoft Edge, this will not work. This is because of a built in security restriction that prevents Microsoft Edge from accessing localhost. You can load up another browser and point it to ```http://localhost:3000```. Or, to get around the localhost restriction, you can follow the instructions [here](http://dev.modern.ie/platform/faq/how-can-i-debug-localhost).
+
