@@ -18,4 +18,8 @@ You can get Git [here](https://git-scm.com/downloads). If you are on Windows, du
 NodeJS and NPM are available together [here](https://nodejs.org/download/). If you are on Windows, you should restart your computer after installing both Git and NodeJS.
 
 <a name="install" />
-## Quick Start
+## Installation
+To install the AppX Generator along with Gulp and Yeoman, open a command prompt/terminal and type:
+```shell
+npm i -g gulp yo generator-appx
+```
