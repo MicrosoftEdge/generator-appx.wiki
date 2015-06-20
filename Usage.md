@@ -1,8 +1,8 @@
 ## Contents
-1. <a href="default">Default Task</a>
-1. <a href="ext">Reverse Proxy</a>
-1. <a href="appxdev">Developing Hosted Apps</a>
-1. <a href="deploy">Deploying as a Static Site to GitHub Pages</a>
+1. <a href="#default">Default Task</a>
+1. <a href="#ext">Reverse Proxy</a>
+1. <a href="#appxdev">Developing Hosted Apps</a>
+1. <a href="#deploy">Deploying as a Static Site to GitHub Pages</a>
 
 <a name="default" />
 ## Default Task
