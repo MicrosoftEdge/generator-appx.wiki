@@ -3,7 +3,7 @@
 ### Contents
 1. <a href="#what">What is AppX Generator?</a>
 1. <a href="#features">AppX Generator Features</a>
-1. <a href="#how">Get Started</a>
+1. <a href="#how">How To Begin</a>
 
 <a name="what" />
 ## What is AppX Generator?
@@ -26,3 +26,8 @@ The scaffolded out project includes the following tools, tasks, and workflows:
 - Shimming non common-js vendor code with other dependencies (like a jQuery plugin)
 - Multiple bundles with shared dependencies
 - Separate compression task for production builds
+
+<a name="how" />
+## How to Begin
+
+To begin creating your own websites and Windows 10 Apps using the AppX Generator, please visit the [Getting Started](https://github.com/alxlu/generator-appx/wiki/Getting-Started).
