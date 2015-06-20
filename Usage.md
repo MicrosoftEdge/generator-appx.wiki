@@ -52,3 +52,13 @@ You can learn more about Browswerify [here](http://browserify.org/).
 This task watches all of your source files for changes. Once you save a file, it will either refresh the page (JavaScript/HTML change) or inject the changes (CSS) accordingly across all browsers.
 
 Browser-Sync also includes additional features such as synchronized browser testing between multiple devices and browsers. Learn more [here](http://www.browsersync.io/)
+
+<a name="ext" />
+## Reverse Proxy
+To run your project with a reverse proxy that tunnels to `localhost`, run:
+```sh
+gulp ext
+```
+The `gulp ext` task will run all the default tasks listed in the [default](#default) section, then use [ngrok](https://ngrok.com/) to provide an public URL to `localhost`. This is particularly useful when developing on machines running on different networks, using RemoteIE, or a browser screenshot service.
+
+After running the command, the console will print out a url which you can use to point browsers on external networks to your server. **Note:** This only lasts as long as your server is running.
