@@ -3,6 +3,7 @@
 1. <a href="#pre">Prerequisites</a>
 1. <a href="#install">Installation</a>
 1. <a href="#hello">&ldquo;Hello World!&rdquo;</a>
+1. <a href="#next">Next Steps</a>
 
 <a name="pre" />
 ## Prerequisites
@@ -32,7 +33,7 @@ npm i -g gulp yo generator-appx
 After you have the generator installed, create a new folder. Then `cd` to it using a command prompt/terminal.
 
 You can create a directory through Windows Explorer/Finder or directly from the command line:
-```shell
+```bash
 mkdir test
 cd test
 ```
@@ -42,7 +43,7 @@ On Windows, if you created the folder using Windows Explorer, you can double cli
 ### Yo
 
 The next step is to get the project scaffolded out. To do this, type the following it your command line:
-```shell
+```bash
 yo appx
 ```
 
@@ -70,6 +71,18 @@ The project will scaffold out the following folder structure.
     └── misc/
 ```
 
+If you created your folder through the command line, or if you've closed the window, you can open the folder in a file explorer using (this will be useful later):
+
+(Windows):
+```cmd
+start .
+```
+or
+(OS X):
+```bash
+open .
+```
+
 ### Run Gulp
 
 Next, simply type:
@@ -80,3 +93,41 @@ This should begin all the default gulp tasks, create a local server, and spawn y
 
 **Note:** If your default browser is Microsoft Edge, this will not work. This is because of a built in security restriction that prevents Microsoft Edge from accessing localhost. You can load up another browser and point it to ```http://localhost:3000```. Or, to get around the localhost restriction, you can follow the instructions [here](http://dev.modern.ie/platform/faq/how-can-i-debug-localhost).
 
+You will notice there will be a new `dist` folder added into our project:
+```
+├── README.md
+├── dist/
+│   ├── bundles/
+│   ├── css/
+│   ├── img/
+│   ├── index.html
+│   ├── js/
+│   ├── swig.html
+│   └── web.config
+├── gulpfile.js/
+│   ├── ...
+├── node_modules/
+│   ├── ...
+├── package.json
+└── src/
+    ├── AppxManifest.xml
+    ├── bundles/
+    ├── css/
+    ├── html/
+    ├── img/
+    ├── js/
+    └── misc/
+```
+
+### Make Some Changes
+
+The `dist` folder (short for distribution) is where all the compiled files from the `src` (short for source) folder end up. This is the folder you would upload to a production folder. By separating our `src` and `dist` folders, we are able to do things like minify our code, preprocess CSS, etc. without having to lose our original source files. Learn more about the folder structure [here](https://alxlu.github.com/generator-appx/wiki).
+
+We will be working entirely out of the `src` folder.
+
+Open the folder in your favorite text editor or IDE, and make a change in one of the files (e.g. `index.html`) and save it. You will see it automatically refresh in every browser you have open.
+
+<a name="next" />
+## Next Steps
+
+If you are fairly comfortable with scaffolding out a new project and are interested in what else this project can offer, please check out the [Usage](https://alxlu.github.com/generator-appx/wiki/Usage) section in the sidebar.
