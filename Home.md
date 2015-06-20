@@ -31,3 +31,5 @@ The scaffolded out project includes the following tools, tasks, and workflows:
 ## How to Begin
 
 To begin creating your own websites and Windows 10 Apps using the AppX Generator, please visit the [Getting Started](https://github.com/alxlu/generator-appx/wiki/Getting-Started) page in the sidebar.
+
+If you would like to get up and running ASAP and you already have Git, NodeJS and NPM installed, please visit the [Quick Start](https://github.com/alxlu/generator-appx/wiki/Quik-Start) page in the sidebar for a condensed version. NOTE: the Quick Start assumes basic familiarity with the command line.
