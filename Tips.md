@@ -42,7 +42,7 @@ Just move the `node_modules` folder up a directory, so the structure now looks l
 └── node_modules/       <-- No longer under Project1 directory.
 ```
 
-You can now instantly scaffold out as many projects as you like almost instantly because their dependencies are already accessible to them (just make sure you answer `No` to the `Automatically install dependencies?` prompt:
+You can now scaffold out as many projects as you like almost instantly because their dependencies are already accessible to them (just make sure you answer `No` to the `Automatically install dependencies?` prompt:
 ```
 ├── Project1
 │   ├── README.md
