@@ -1,1 +1,21 @@
-## Contents
+## Quick Start
+
+**Note:** The Quick Start assumes you already have some experience with the commandline as well as Git, NodeJS, and NPM installed. Otherwise you should start with the [Getting Started](https://github.com/alxlu/generator-appx/wiki/Getting-Started) section in the sidebar.
+
+### Install Gulp, Yeoman, and the template
+```sh
+npm i -g gulp yo generator appx
+```
+
+### Scaffold out the project
+```sh
+yo appx
+```
+
+### Run Gulp
+```
+gulp
+```
+
+### Screencast
+[![asciicast](https://asciinema.org/a/5ucpi22l0zcro1o2j5qn989c6.png)](https://asciinema.org/a/5ucpi22l0zcro1o2j5qn989c6)
