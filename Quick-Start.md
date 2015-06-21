@@ -11,6 +11,7 @@ npm i -g gulp yo generator appx
 ```sh
 yo appx
 ```
+To easily speed this process up significantly check out the [Tips](https://github.com/alxlu/generator-appx/wiki/Tips/#modules) section in the sidebar.
 
 ### Run Gulp
 ```
