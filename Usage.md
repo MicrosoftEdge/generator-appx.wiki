@@ -87,3 +87,10 @@ If you have a server hosted somewhere else, you can use (currently broken):
 ```
 gulp appx --url http://alxlu.github.io/generator-appx
 ```
+<a name="deploy" />
+## Deploying as a Static Site to GitHub Pages
+GitHub provides free, unlimited static hosting for your projects through GitHub Pages. If you already have a repository set up, this task will deploy your build folder to GitHub Pages.
+
+So if you had a repository at `https://github.com/{user}/{project}`, you could access the deployed site at `https://{user}.github.io/{project}`.
+
+You can find more information about GitHub Pages [here](https://pages.github.com/).
