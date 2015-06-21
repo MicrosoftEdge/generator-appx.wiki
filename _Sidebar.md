@@ -3,7 +3,6 @@
 * [Quick Start](https://github.com/alxlu/generator-appx/wiki/Quick-Start)
 * [Getting Started](https://github.com/alxlu/generator-appx/wiki/Getting-Started)
 * [Usage](https://github.com/alxlu/generator-appx/wiki/Usage)
-* [Project Structure](https://github.com/alxlu/generator-appx/wiki/Project-Structure)
 * [Tips](https://github.com/alxlu/generator-appx/wiki/Tips)
 * [Examples](https://github.com/alxlu/generator-appx/wiki/Examples)
 * [Editing the Gulpfile](https://github.com/alxlu/generator-appx/wiki/Editing-Gulpfile)
