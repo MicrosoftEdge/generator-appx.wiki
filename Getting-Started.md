@@ -49,7 +49,7 @@ yo appx
 
 You will then receive a few prompts. If this is your first time scaffolding out a project, it is recommended to just accept the defaults. To do so, you can just hit `Enter` to each prompt.
 
-Yeoman will then scaffold out the app for you and proceed to install the npm dependencies. This step will take some time on slower machines because of the npm dependency installation. To easily speed this process up significantly check out the [Tips](https://github.com/alxlu/generator-appx/wiki/Tips) section in the sidebar.
+Yeoman will then scaffold out the app for you and proceed to install the npm dependencies. This step will take some time on slower machines because of the npm dependency installation. To easily speed this process up significantly check out the [Tips](https://github.com/alxlu/generator-appx/wiki/Tips/#modules) section in the sidebar.
 
 ### Folder Structure
 
