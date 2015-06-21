@@ -9,3 +9,4 @@
 This project was created to cater to a broad audience. If you are only interested in building small to mid-size demos, there is no need to customize the file. However, for more serious projects, it is recommended that you tailor the Gulpfile to fit your project's needs.
 
 ## Gulpfile.js Structure
+Coming soon!
