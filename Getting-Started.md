@@ -40,6 +40,9 @@ cd test
 
 On Windows, if you created the folder using Windows Explorer, you can double click to enter the folder to view its contents. There is a quick shortcut you can do to bring up a command line in the proper directory. Both the command prompt or the Git Bash shell will work. To bring up a command prompt, `shift` + right click in the folder and click `Open command window here`. For Git Bash, just right click and click `Git Bash here...`.
 
+[[cmd-shortcut.png]]
+
+
 ### Yo
 
 The next step is to get the project scaffolded out. To do this, type the following it your command line:
