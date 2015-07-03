@@ -18,6 +18,11 @@ You can get Git [here](https://git-scm.com/downloads). If you are on Windows, du
 ### NodeJS and NPM
 NodeJS and NPM are available together [here](https://nodejs.org/download/). If you are on Windows, you should restart your computer after installing both Git and NodeJS.
 
+### Developer Mode
+To start develop Windows 10 Apps, you must have [Developer mode](https://msdn.microsoft.com/en-us/library/windows/apps/dn706236.aspx) enabled.
+On your device that you want to enable, go to `Settings`. Choose `Update & security`. Then choose `For developers` and select `Developer mode`.
+[[images/dev-mode.png]]
+
 <a name="install" />
 ## Installation
 To install the AppX Generator along with Gulp and Yeoman, open a command prompt/terminal and type:
