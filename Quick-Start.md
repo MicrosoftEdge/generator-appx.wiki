@@ -1,6 +1,6 @@
 ## Quick Start
 
-**Note:** The Quick Start assumes you already have some experience with the command line as well as Git, NodeJS, and NPM installed. Otherwise, you should start with the [Getting Started](https://github.com/alxlu/generator-appx/wiki/Getting-Started) section in the sidebar.
+**Note:** The Quick Start assumes you already have some experience with the command line as well as Git, NodeJS, and NPM installed. Otherwise, you should start with the [Getting Started](https://github.com/MicrosoftEdge/generator-appx/wiki/Getting-Started) section in the sidebar.
 
 ### Install Gulp, Yeoman, and the template
 ```sh
@@ -11,7 +11,7 @@ npm i -g gulp yo generator appx
 ```sh
 yo appx
 ```
-To easily speed this process up significantly check out the [Tips](https://github.com/alxlu/generator-appx/wiki/Tips/#modules) section in the sidebar.
+To easily speed this process up significantly check out the [Tips](https://github.com/MicrosoftEdge/generator-appx/wiki/Tips/#modules) section in the sidebar.
 
 ### Run Gulp
 ```

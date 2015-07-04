@@ -42,7 +42,7 @@ This task copies any miscellaneous files from `src/misc` to the root of the `dis
 **Note:** unlike the Images, JS, and SASS tasks, this task copies the files to the root of the `dist` directory. This should be taken into account when linking your CSS and JavaScript files.
 
 ### Browserify
-This task lets you use NodeJS style CommonJS modules on the front-end. It is used on several prominent web properties from companies like Facebook and Netflix. To learn more about using Browserify with this project, please check out the [Examples](https://github.com/alxlu/generator-appx/wiki/Examples#Browserify) section.
+This task lets you use NodeJS style CommonJS modules on the front-end. It is used on several prominent web properties from companies like Facebook and Netflix. To learn more about using Browserify with this project, please check out the [Examples](https://github.com/MicrosoftEdge/generator-appx/wiki/Examples#Browserify) section.
 
 Browserify also lets you add transforms to transpile your code. This is useful if you want to use ES6/JavaScript 2015 or JSX.
 
@@ -85,7 +85,7 @@ This will side-load and launch a Windows 10 Hosted App that points to the remote
 
 If you have a server hosted somewhere else, you can use (currently broken):
 ```
-gulp appx --url http://alxlu.github.io/generator-appx
+gulp appx --url http://MicrosoftEdge.github.io/generator-appx
 ```
 <a name="deploy" />
 ## Deploying as a Static Site to GitHub Pages

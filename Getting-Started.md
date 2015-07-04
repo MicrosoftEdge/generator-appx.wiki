@@ -57,7 +57,7 @@ yo appx
 
 You will then receive a few prompts. If this is your first time scaffolding out a project, it is recommended to just accept the defaults. To do so, you can just hit `Enter` to each prompt.
 
-Yeoman will then scaffold out the app for you and proceed to install the npm dependencies. This step will take some time on slower machines because of the npm dependency installation. To easily speed this process up significantly check out the [Tips](https://github.com/alxlu/generator-appx/wiki/Tips/#modules) section in the sidebar.
+Yeoman will then scaffold out the app for you and proceed to install the npm dependencies. This step will take some time on slower machines because of the npm dependency installation. To easily speed this process up significantly check out the [Tips](https://github.com/MicrosoftEdge/generator-appx/wiki/Tips/#modules) section in the sidebar.
 
 ### Folder Structure
 
@@ -129,7 +129,7 @@ You will notice there will be a new `dist` folder added into our project:
 
 ### Make Some Changes
 
-The `dist` folder (short for distribution) is where all the compiled files from the `src` (short for source) folder end up. This is the folder you would upload to a production folder. By separating our `src` and `dist` folders, we are able to do things like minify our code, preprocess CSS, etc. without having to lose our original source files. Learn more about the folder structure [here](https://github.com/alxlu/generator-appx/wiki).
+The `dist` folder (short for distribution) is where all the compiled files from the `src` (short for source) folder end up. This is the folder you would upload to a production folder. By separating our `src` and `dist` folders, we are able to do things like minify our code, preprocess CSS, etc. without having to lose our original source files. Learn more about the folder structure [here](https://github.com/MicrosoftEdge/generator-appx/wiki).
 
 We will be working entirely out of the `src` folder.
 
@@ -138,7 +138,7 @@ Open the folder in your favorite text editor or IDE, and make a change in one of
 <a name="next" />
 ## Next Steps
 
-If you are fairly comfortable with scaffolding out a new project and are interested in what else this project can offer, please check out the [Usage](https://github.com/alxlu/generator-appx/wiki/Usage) section in the sidebar.
+If you are fairly comfortable with scaffolding out a new project and are interested in what else this project can offer, please check out the [Usage](https://github.com/MicrosoftEdge/generator-appx/wiki/Usage) section in the sidebar.
 
-For a quick refresher, you can visit the [Quick Start](https://github.com/alxlu/generator-appx/wiki/Quick-Start) section in the sidebar or check out the asciicinema recording below:
+For a quick refresher, you can visit the [Quick Start](https://github.com/MicrosoftEdge/generator-appx/wiki/Quick-Start) section in the sidebar or check out the asciicinema recording below:
 [![asciicast](https://asciinema.org/a/5ucpi22l0zcro1o2j5qn989c6.png)](https://asciinema.org/a/5ucpi22l0zcro1o2j5qn989c6)
